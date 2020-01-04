@@ -16,3 +16,11 @@ Treca nedelja: Dodata animacija iskakanja kuglica iz nasumicno odabrane rupe. Ma
 
 Plan za narednu: Animirati palicu tako da se pritiskom odgovarajuceg broja (1-9) ona "udara" odgovarajucu rupu.
 
+
+***
+
+Cetvrta nedelja: Odradjena animacija palice tako da se pritiskom broja 1-9 on pomera iznad odgovarajuce rupe kako bi udarila kuglicu. 
+
+Plan za narednu: Uskladii animaciju palice i kuglice i osmisliti kako da se registruje uspesan udarac da bi se na taj nacin skupljali poeni.
+
+
